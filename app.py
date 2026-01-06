@@ -42,10 +42,6 @@ st.set_page_config(
 # Initialize session state
 init_session()
 
-# Title and description
-st.title(f"{APP_ICON} {APP_TITLE}")
-st.markdown(APP_DESCRIPTION)
-
 # Render sidebar and get options
 sidebar_options = render_sidebar()
 
@@ -64,8 +60,6 @@ else:  # comparison
     analysis_type = 'full'
 
 # Main content - File Upload based on mode
-st.markdown("---")
-
 if mode == 'comparison':
     st.subheader("📊 Upload Two Contracts to Compare")
     

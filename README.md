@@ -96,7 +96,7 @@ Generate beautifully formatted PDF reports ready to share with stakeholders.
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/contract-analyzer.git
+git clone https://github.com/MattiasNyqvist/contract-analyzer.git
 cd contract-analyzer
 ```
 
@@ -261,8 +261,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **Mattias Nyqvist**
 - Portfolio: [Coming Soon]
-- LinkedIn: [Your LinkedIn]
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- LinkedIn: https://www.linkedin.com/in/mattias-nyqvist/
+- GitHub: [@MattiasNyqvist](https://github.com/MattiasNyqvist)
 
 ## Acknowledgments
 
@@ -283,4 +283,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Built with care for better contract analysis**
+**Built with care for better contract analysis**https://www.linkedin.com/in/mattias-nyqvist/
