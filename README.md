@@ -13,7 +13,11 @@
 
 AI-powered contract analysis tool for risk detection, clause evaluation, and comprehensive legal document review.
 
-![Contract Analyzer](docs/screenshots/03-single-results.png)
+
+![Contract Analyser](docs/screenshots/00-start.png)
+
+
+![Contract Analyzer Singel Result](docs/screenshots/03-single-results.png)
 
 ## Features
 
